@@ -1,0 +1,85 @@
+Ye short theory tum apni **Design Patterns** file ke starting me likh sakte ho.
+
+---
+
+## **Design Patterns (Short Theory)**
+
+### **What is a Design Pattern?**
+
+A **Design Pattern** is a **reusable and proven solution** to commonly occurring software design problems. It is a **blueprint** for writing clean, maintainable, scalable, and reusable code. It is **not ready-made code**, but a guideline on how to solve a problem.
+
+### **Why do we use Design Patterns?**
+
+* Makes code reusable.
+* Improves code readability.
+* Reduces code duplication.
+* Makes code easy to maintain.
+* Follows best coding practices.
+* Helps build scalable applications.
+
+---
+
+## **Types of Design Patterns**
+
+### **1. Creational Design Patterns**
+
+* Focus on **object creation**.
+* Decide **how objects should be created** efficiently.
+* Examples: Singleton, Factory, Builder, Prototype.
+
+**Memory Trick:** 🏗️ **"Object Banane Wale Patterns."**
+
+---
+
+### **2. Structural Design Patterns**
+
+* Focus on **how classes and objects are connected**.
+* Help organize the structure of the application.
+* Examples: Adapter, Decorator, Facade, Bridge, Proxy, Composite.
+
+**Memory Trick:** 🏠 **"Objects Ko Jodne Wale Patterns."**
+
+---
+
+### **3. Behavioral Design Patterns**
+
+* Focus on **communication and behavior between objects**.
+* Define how objects interact with each other.
+* Examples: Observer, Strategy, Command, State, Iterator, Mediator.
+
+**Memory Trick:** 🤝 **"Objects Ki Communication Aur Behaviour."**
+
+---
+
+## **Advantages**
+
+* ✔ Reusable code
+* ✔ Easy maintenance
+* ✔ Loose coupling
+* ✔ Better scalability
+* ✔ Easier testing
+* ✔ Improves code quality
+
+---
+
+## **Disadvantages**
+
+* ❌ Initial learning curve
+* ❌ Can increase complexity for small projects
+* ❌ Choosing the wrong pattern can make code harder to understand
+
+---
+
+## **Easy Trick to Remember**
+
+```text
+Creational  → Banane (Create Objects)
+Structural  → Jodne (Connect Objects)
+Behavioral  → Baat Karne (Object Communication)
+```
+
+### **Interview Definition (1 Line)**
+
+> **A Design Pattern is a reusable, proven solution to common software design problems that helps in creating clean, maintainable, and scalable software.**
+
+Iske baad har pattern (Singleton, Factory, Builder, Observer, etc.) ki tum alag file bana sakte ho with **theory + real-life example + Java code + interview questions**.
