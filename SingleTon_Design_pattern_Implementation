@@ -1,1 +1,124 @@
+Imp points
 
+Interview Question
+
+Q. Singleton class me object kitni baar banta hai?
+
+👉 Sirf ek baar.
+
+Q. Constructor private kyu hota hai?
+
+👉 Taaki class ke bahar se koi new keyword use karke object na bana sake.
+
+Q. Object kaise access karte hain?
+
+👉 Singleton.getInstance()
+
+
+
+
+Advantages
+
+✅ Memory bachti hai.
+
+✅ Sirf ek object.
+
+✅ Global access.
+
+✅ Database Connection ke liye useful.
+
+✅ Logger ke liye useful.
+
+Disadvantages
+
+❌ Testing difficult.
+
+❌ Global state create karta hai.
+
+❌ Multi-threading me dikkat aa sakti hai agar sahi implementation na ho.
+
+
+
+
+
+
+Ex
+
+
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+class singleton{
+    
+    private static singleton instance=new singleton();
+    private singleton(){
+        System.out.println("Singleton Object Created");
+    }
+    public static singleton getinstance(){
+        return instance;
+    }
+    
+}
+class Main {
+    public static void main(String[] args) {
+      
+                singleton s1 = singleton.getinstance();
+        singleton s2 = singleton.getinstance();
+        System.out.println(s1==s2);
+
+
+
+
+
+
+
+
+
+
+
+
+
+    }
+}
+
+
+
+
+
+Bank Ex Singleton
+
+// Online Java Compiler
+
+
+class Bank{
+    private String name;
+    private int  InterestRate;
+    private static Bank instance=new Bank();// objet ban gya
+    private Bank(){
+        name="SBI";
+        InterestRate=7;
+    }
+      // Update Interest Rate
+    public void updateInterestRate(int  rate) {
+        InterestRate = rate;
+    }
+    public static Bank  getinstance(){
+        return instance;
+    }
+    public void display(){
+        System.out.println("The Bank Details Are");
+        System.out.println(name);
+        System.out.println(InterestRate);
+    }
+}
+class Main {
+    public static void main(String[] args) {
+          Bank b1 = Bank.getinstance();
+        b1.display();
+        
+           Bank b2 = Bank.getinstance();
+          b2. updateInterestRate(8);
+          b2.display();
+          System.out.println(b1==b2);
+        
+    }
+}
